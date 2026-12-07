@@ -28,7 +28,7 @@ chapter12.txt:0
 
 ## Question 3
 
-$ grep -c Alice ls chapter[[:digit:]]*
+$ grep -c Alice chapter[[:digit:]]*
 
 Output:
 chapter01.txt:28
@@ -44,4 +44,12 @@ chapter10.txt:30
 chapter11.txt:16
 chapter12.txt:23
 
+
+## Question 4
+
+Important thing to remember is to make the file executable by typing the command 
+
+$ chmod u+x q4.sh 
+
+In the script I included a command to switch the working directory to the absolute path to the chapters folder on my computer. This allows me to run the script from any directory. In a more realistic scenario the path to the txt files could be included in a config file. 
 
