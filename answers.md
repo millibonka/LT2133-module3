@@ -114,4 +114,37 @@ Output (shortened output version for this assignement after adding *| head* at t
    1112 ’
    1115 ‘
 
+After playing around with the sorting of the final order:
+
+$ tr ' ' '\n' < tokenized.txt | sort | uniq -c | sort -nr | head
+
+Output:
+   2418 ,
+   1638 the
+   1115 ‘
+   1112 ’
+    989 .
+    866 and
+    725 to
+    631 a
+    595 it
+    553 she
+
+## Question 7
+
+Different systems may have different locale settings, which will influence how the characters are sorted. My own setting is en_US.UTF-8 where punctuation is ordered by the locale's own rules rather than by ASCII code, so the order of tokens such as *!*, *(* and *,* differs from the example output. 
+
+As default sort compares lines as text, -n makes it compare the counts by their numeric values. Without it, the output looked in the following way:
+
+     15 face
+     15 done
+     15 called
+     15 because
+    153 for
+    152 they
+    151 so
+     14 us
+     14 trying
+
+-r is needed to reverse the sort, as by default it goes from smallest to biggest, so in order to see the highest values on the top of the list, it needs to be reversed. 
 
