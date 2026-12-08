@@ -227,3 +227,23 @@ Output:
      79 it      was
      78 in      the
      78 alice   ,
+
+
+## Question 11
+
+$ tr ' ' '\n' < tokenized.txt > one_token_per_line && tail -n+2 one_token_per_line > one_token_per_line_shifted && tail -n+3 one_token_per_line > one_token_per_line_shifted2 && paste one_token_per_line one_token_per_line_shifted one_token_per_line_shifted2 | sort | uniq -c | sort -nr && rm one_token_per_line one_token_per_line_shifted one_token_per_line_shifted2
+
+Output (with *head*)
+    216 ,       ’       said
+    203 ’       said    the
+    115 ’       said    alice
+    110 .       ’       ‘
+     69 .       ‘       i
+     65 !       ’       said
+     59 ,       ’       the
+     54 *       *       *
+     53 the     mock    turtle
+     50 alice   .       ‘
+
+
+## Question 12
