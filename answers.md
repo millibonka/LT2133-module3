@@ -198,3 +198,32 @@ Output (with *| head* at the end for shorter output):
 34 9
 
 
+# 4 Counting pairs, triples of words
+
+## Question 10
+
+I've put all commands in the exercise tutorial together in one line into:
+
+$ tr ' ' '\n' < tokenized.txt > one_token_per_line && tail -n+2 one_token_per_line > one_token_per_line_shifted && paste one_token_per_line one_token_per_line_shifted | sort | uniq -c | sort -nr | head -n20 && rm one_token_per_line one_token_per_line_shifted
+
+Output:
+    460 ,       and
+    427 .       ‘
+    397 ,       ’
+    330 ’       said
+    282 !       ’
+    241 ’       ‘
+    207 said    the
+    199 ,       ‘
+    188 .       ’
+    169 ‘       i
+    157 ?       ’
+    129 of      the
+    115 said    alice
+    108 ’       the
+     97 in      a
+     83 ,       i
+     82 and     the
+     79 it      was
+     78 in      the
+     78 alice   ,
