@@ -247,3 +247,24 @@ Output (with *head*)
 
 
 ## Question 12
+
+The command is *egrep -v '[[:punct:]]'* and it goes after paste and before sort.
+
+## Question 13
+
+     53 the     mock    turtle
+     30 the     march   hare
+     29 said    the     king
+     21 the     white   rabbit
+     20 said    the     hatter
+     19 said    to      herself
+     19 said    the     mock
+     18 said    the     caterpillar
+     17 she     went    on
+     17 she     said    to
+
+# 5 Tokenization
+
+## Question 14
+
+
