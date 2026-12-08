@@ -95,3 +95,23 @@ chapter10.txt   0.100
 chapter11.txt   0.062
 chapter12.txt   0.081
 
+# 2 Combining commands in pipelines: Making a list with word counts
+
+## Question 6
+(run in the same directory as the tokenized.txt file)
+
+$ tr ' ' '\n' < tokenized.txt | sort | uniq -c
+
+Output (shortened output version for this assignement after adding *| head* at the of the command)
+    4 _
+    264 --
+   2418 ,
+    194 ;
+    233 :
+    450 !
+    202 ?
+    989 .
+   1112 ’
+   1115 ‘
+
+
