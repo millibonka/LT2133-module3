@@ -148,3 +148,53 @@ As default sort compares lines as text, -n makes it compare the counts by their 
 
 -r is needed to reverse the sort, as by default it goes from smallest to biggest, so in order to see the highest values on the top of the list, it needs to be reversed. 
 
+# 3 Distribution of frequencies
+
+## Question 8
+
+This command *sed -E 's/^ +//'* added at the end of the pipe from the previous exercise, going from:
+
+$ tr ' ' '\n' < tokenized.txt | sort | uniq -c | head
+      4 _
+    264 --
+   2418 ,
+    194 ;
+    233 :
+    450 !
+    202 ?
+    989 .
+   1112 ’
+   1115 ‘
+
+
+...to:
+
+$ tr ' ' '\n' < tokenized.txt | sort | uniq -c | sed -E 's/^ +//' | head
+4 _
+264 --
+2418 ,
+194 ;
+233 :
+450 !
+202 ?
+989 .
+1112 ’
+1115 ‘
+
+
+## Question 9
+
+$ tr ' ' '\n' < tokenized.txt | sort | uniq -c | sed -E 's/^ +//' | cut -d' ' -f1 | sort | uniq -c | sort -nr
+Output (with *| head* at the end for shorter output):
+1151 1
+400 2
+227 3
+149 4
+93 5
+59 7
+59 6
+49 8
+35 10
+34 9
+
+
