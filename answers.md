@@ -9,7 +9,7 @@ chapter01.txt  chapter02.txt  chapter03.txt  chapter04.txt  chapter05.txt  chapt
 
 ## Question 2
 
-$ grep -c Dinah ls chapter[[:digit:]]*
+$ grep -c Dinah chapter[[:digit:]]*
 
 Output:
 chapter01.txt:4
@@ -51,7 +51,13 @@ Important thing to remember is to make the file executable by typing the command
 
 $ chmod u+x q4.sh 
 
-In the script I included a command to switch the working directory to the absolute path to the chapters folder on my computer. This allows me to run the script from any directory. In a more realistic scenario the path to the txt files could be included in a config file. 
+In the script I included the possibility to provide the path to the chapters folder, by default it leads to the local copy of the chapters on my computer.
+
+I run it:
+$ ./q4.sh 
+
+But it can be run:
+$ ./q4.sh /home/teachy-teacher/foldy-folder/chapters
 
 Output:
 chapter01.txt:28           212 chapter01.txt
